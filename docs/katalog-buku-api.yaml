@@ -1,0 +1,161 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Katalog Buku API
+meta:
+  id: wrk_9bae183686274471bf1f0fd263f278a8
+  created: 1797611865457
+  modified: 1797612010801
+  description: ""
+collection:
+  - url: http://127.0.0.1:8000/api/books
+    name: GET Daftar Buku
+    meta:
+      id: req_a769d5b1207248ef9c01b1ee2c9b1285
+      created: 1797611865584
+      modified: 1797612088202
+      isPrivate: false
+      description: ""
+      sortKey: -1797611865584
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:8000/api/books
+    name: POST Tambah Buku
+    meta:
+      id: req_c90dbf7b78784190b323576b5a2ca8bb
+      created: 1797612122581
+      modified: 1797612164827
+      isPrivate: false
+      description: ""
+      sortKey: -1797612122581
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "title": "Pengujian Insomnia Katalog Buku",
+          "author_name": "Zanita",
+          "first_publish_year": 2026
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:8000/api/books/63
+    name: GET Detail Buku
+    meta:
+      id: req_5311265c4d914526a9bbe8fcaf29f14c
+      created: 1797612210633
+      modified: 1797612231327
+      isPrivate: false
+      description: ""
+      sortKey: -1797612210633
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:8000/api/books/63
+    name: PUT Update Buku
+    meta:
+      id: req_d1155c852d604371944dfbd006ed883a
+      created: 1797612281010
+      modified: 1797612316585
+      isPrivate: false
+      description: ""
+      sortKey: -1797612281010
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "title": "Pengujian Insomnia Katalog Buku - Updated",
+          "author_name": "Zanita",
+          "first_publish_year": 2026
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:8000/api/books/63
+    name: DELETE Hapus Buku
+    meta:
+      id: req_f2e038de8465446e8172769bf0e002f5
+      created: 1797612349593
+      modified: 1797612375466
+      isPrivate: false
+      description: ""
+      sortKey: -1797612349593
+    method: DELETE
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:8000/api/books/sync
+    name: POST Sinkronisasi Buku
+    meta:
+      id: req_32290d0da14f425b8d9028722eeec434
+      created: 1797612415590
+      modified: 1797612449110
+      isPrivate: false
+      description: ""
+      sortKey: -1797612415590
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "query": "laravel"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_b909165c2ccfdc10941e9a8b8546e697675efa57
+    created: 1797611865460
+    modified: 1797611865460
+environments:
+  name: Base Environment
+  meta:
+    id: env_b909165c2ccfdc10941e9a8b8546e697675efa57
+    created: 1797611865459
+    modified: 1797611865459
+    isPrivate: false
